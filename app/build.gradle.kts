@@ -52,6 +52,7 @@ dependencies {
     implementation(libs.firebase.analytics)
     implementation(libs.coroutines.play.services)
     implementation(libs.lifecycle.viewmodel.compose)
+    implementation(libs.lifecycle.runtime.compose)
 
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
