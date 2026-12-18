@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551636193260",
+    "project_id": "per14-145b9",
+    "storage_bucket": "per14-145b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551636193260:android:a74f86481da2f8a0babac9",
+        "android_client_info": {
+          "package_name": "com.example.per14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2WJQtFqjRzig7Al8IJLK61vY-w587Q4s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
